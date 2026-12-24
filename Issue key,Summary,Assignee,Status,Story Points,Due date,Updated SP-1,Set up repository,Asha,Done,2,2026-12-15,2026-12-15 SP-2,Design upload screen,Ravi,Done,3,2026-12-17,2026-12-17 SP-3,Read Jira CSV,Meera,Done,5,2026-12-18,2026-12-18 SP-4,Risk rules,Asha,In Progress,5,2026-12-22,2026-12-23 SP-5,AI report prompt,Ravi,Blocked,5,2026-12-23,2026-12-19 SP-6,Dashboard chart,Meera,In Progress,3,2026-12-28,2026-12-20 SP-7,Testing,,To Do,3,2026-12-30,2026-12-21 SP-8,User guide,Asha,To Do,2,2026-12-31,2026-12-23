@@ -1,0 +1,9 @@
+Issue key,Summary,Assignee,Status,Story Points,Due date,Updated
+SP-1,Set up repository,Asha,Done,2,2026-12-15,2026-12-15
+SP-2,Design upload screen,Ravi,Done,3,2026-12-17,2026-12-17
+SP-3,Read Jira CSV,Meera,Done,5,2026-12-18,2026-12-18
+SP-4,Risk rules,Asha,In Progress,5,2026-12-22,2026-12-23
+SP-5,AI report prompt,Ravi,Blocked,5,2026-12-23,2026-12-19
+SP-6,Dashboard chart,Meera,In Progress,3,2026-12-28,2026-12-20
+SP-7,Testing,,To Do,3,2026-12-30,2026-12-21
+SP-8,User guide,Asha,To Do,2,2026-12-31,2026-12-23
